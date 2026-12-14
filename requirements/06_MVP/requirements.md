@@ -19,7 +19,7 @@ Das System muss mit dem existierenden LSF und Raummanagement des LFS der Hochsch
 Impulsfrage: Was ist der schlimmste „Versehentlich-auf-den-roten-Knopf-gedrückt“-Moment, der einem gestressten Nutzer passieren kann?
 Antwort: Das Schlimmste ist eine versehentliche Reservierung zu machen oder eine bestehende Reservierung zu stornieren
 
-Anforderung: Reservierungen und Vorreservierungen müssen zu jeder Zeit Stornierbar oder Änderbar sein und durch einen weiteren Bestätigungsknopf gesichert sein
+Anforderung: Reservierungen und Vorreservierungen müssen zu jeder Zeit Stornierbar oder Änderbar sein und durch einen weiteren "Rückgängig machen" Knopf mit Zeitfenster gesichert sein.
 
 ### Erkennbarkeit der Angemessenheit (Appropriateness Recognizability)
 
