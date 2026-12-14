@@ -35,8 +35,8 @@ Was ist der schlimmste „Versehentlich-auf-den-roten-Knopf-gedrückt“-Moment,
 Das Schlimmste ist eine versehentliche Reservierung zu machen oder eine bestehende Reservierung zu stornieren.
 
 **Anforderung:**
-Reservierungen und Vorreservierungen müssen zu jeder Zeit stornierbar oder änderbar sein und durch einen weiteren
-Bestätigungsknopf gesichert sein
+Anforderung: Reservierungen und Vorreservierungen müssen jederzeit Stornierbar oder Änderbar sein und durch einen
+"Rückgängig machen" Knopf mit Zeitfenster gesichert sein.
 
 ### Erkennbarkeit der Angemessenheit (Appropriateness Recognizability)
 
