@@ -21,4 +21,5 @@ Anforderung: Reservierungen und Vorreservierungen müssen zu jeder Zeit Stornier
 **Impulsfrage:**
 
 Impulsfrage: Was ist der schlimmste „Versehentlich-auf-den-roten-Knopf-gedrückt“-Moment, der einem gestressten Nutzer passieren kann?
+Antwort: Das Schlimmste ist eine versehentliche Reservierung zu machen oder eine bestehende Reservierung zu stornieren
 
