@@ -16,8 +16,6 @@ Das System muss mit dem existierenden LSF und Raummanagement des LFS der Hochsch
 
 ### Schutz vor Fehlbedienung
 
-**Impulsfrage:**
-
 Impulsfrage: Was ist der schlimmste „Versehentlich-auf-den-roten-Knopf-gedrückt“-Moment, der einem gestressten Nutzer passieren kann?
 Antwort: Das Schlimmste ist eine versehentliche Reservierung zu machen oder eine bestehende Reservierung zu stornieren
 
