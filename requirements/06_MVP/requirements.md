@@ -20,4 +20,5 @@ Anforderung: Reservierungen und Vorreservierungen müssen zu jeder Zeit Stornier
 
 **Impulsfrage:**
 
+Impulsfrage: Was ist der schlimmste „Versehentlich-auf-den-roten-Knopf-gedrückt“-Moment, der einem gestressten Nutzer passieren kann?
 
