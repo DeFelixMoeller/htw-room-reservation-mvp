@@ -16,6 +16,8 @@ Das System muss mit dem existierenden LSF und Raummanagement des LFS der Hochsch
 
 ### Schutz vor Fehlbedienung
 
+Anforderung: Reservierungen und Vorreservierungen müssen zu jeder Zeit Stornierbar oder Änderbar sein und durch einen weiteren Bestätigungsknopf gesichert sein
+
 **Impulsfrage:**
 
 
