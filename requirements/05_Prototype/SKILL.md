@@ -11,6 +11,7 @@ Schnelle Visualisierung und Diskussion einer Produktidee mit potenziellen Auftra
 
 **Eingabe:** POV-Statement  
 **Ergebnis:**
+
 - Fachliches Domainmodell
 - Prozessbeschreibung
 - Screen-Konzept
@@ -33,6 +34,7 @@ Schnelle Visualisierung und Diskussion einer Produktidee mit potenziellen Auftra
 ## 3. Phase 1 – POV analysieren
 
 POV zerlegen in:
+
 - Zielgruppe
 - Ausgangssituation
 - Bedürfnis oder Problem
@@ -45,6 +47,7 @@ Unklarheiten klären. Annahmen dokumentieren.
 Fachliche Begriffe und Zusammenhänge identifizieren.
 
 Für jedes Domainobjekt:
+
 - Name und Definition
 - Attribute
 - Zustände
@@ -52,6 +55,7 @@ Für jedes Domainobjekt:
 - Beziehungen zu anderen Objekten
 
 Zusätzlich:
+
 - Entitäten und Wertobjekte unterscheiden
 - Fachliche Regeln erfassen
 - Einheitliche Fachsprache festlegen
@@ -62,6 +66,7 @@ Darstellung: Tabellen oder Mermaid-Diagramme.
 ## 5. Phase 3 – Prozess beschreiben
 
 Für den Kernprozess:
+
 - Auslöser
 - Beteiligte Rollen
 - Ausgangszustand
@@ -75,6 +80,7 @@ Für den Kernprozess:
 ## 6. Phase 4 – Umfang priorisieren
 
 Festlegen:
+
 - Kernprozess
 - Benötigte Domainobjekte
 - Benötigte Informationen
@@ -82,6 +88,7 @@ Festlegen:
 - Notwendige Screens
 
 Prioritäten:
+
 - Muss
 - Sollte
 - Optional
@@ -91,6 +98,7 @@ Auf einen kleinen, durchgängigen Anwendungsfall konzentrieren.
 ## 7. Phase 5 – Screen-Konzept erstellen
 
 Für jeden Screen:
+
 - Zweck
 - Angezeigte Domainobjekte
 - Informationen
@@ -99,6 +107,7 @@ Für jeden Screen:
 - Eingaben und Rückmeldungen
 
 Zusätzlich:
+
 - Einstiegspunkt
 - Prozessübergänge
 - Fehler- und Leerzustände
@@ -149,6 +158,7 @@ LocalStorage optional. Standardmäßig keine dauerhafte Speicherung.
 Anwender kennen weder POV noch Domainmodell oder Prozessbeschreibung.
 
 Deshalb:
+
 - Selbsterklärende Navigation
 - Eindeutige Screen-Titel
 - Verständliche Aktionsbezeichnungen
@@ -170,6 +180,7 @@ Ziel: etwa alle zehn Minuten ein präsentierbarer Zwischenstand. Zeitangabe als 
 4. **Weitere Iterationen:** Details und optionale Funktionen
 
 Pro Iteration:
+
 - Kleine, durchgängige Funktionseinheit
 - Bestehenden Stand erweitern
 - Prototyp startbar halten
@@ -177,6 +188,7 @@ Pro Iteration:
 - Präsentierbaren Stand sichern
 
 Nach jeder Iteration:
+
 - Neu: umgesetzte Funktionen
 - Demo: vorführbarer Ablauf
 - Offen: fehlende Funktionen
@@ -203,11 +215,13 @@ Fehler beheben, ohne den letzten funktionierenden Stand zu gefährden.
 Nur mit ausdrücklicher Freigabe.
 
 Vorher:
+
 - Repository prüfen
 - Zielpfad festlegen
 - Bestehende Konfiguration berücksichtigen
 
 Veröffentlichung:
+
 - Prototyp isoliert unter `prototype/`
 - GitHub Actions für Deployment
 - GitHub Pages aktivieren
@@ -234,4 +248,5 @@ Action-Versionen bei Bedarf anhand der aktuellen GitHub-Dokumentation prüfen.
 - Prototyp lokal startbar
 - GitHub-Veröffentlichung nur bei Freigabe
 
-**Erfolgskriterium:** Ein fachfremder Interessent kann den Prototyp ohne Einweisung öffnen, den Kernprozess selbstständig durchspielen und die Produktidee fundiert diskutieren.
+**Erfolgskriterium:** Ein fachfremder Interessent kann den Prototyp ohne Einweisung öffnen, den Kernprozess
+selbstständig durchspielen und die Produktidee fundiert diskutieren.
